@@ -1,7 +1,3 @@
-# Glorious Geckos Charter
-
-Thorough the project we will use this guideline.
-
 # Learning Goals
 
 * Frontend
