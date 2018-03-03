@@ -21,6 +21,8 @@
   - Code Reviews
   - Pair Programming
 
+* Deployment
+
 # Project Selection
 
 We are going to build a clone of Pinterest.
