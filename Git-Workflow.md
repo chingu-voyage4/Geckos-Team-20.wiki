@@ -27,8 +27,13 @@
 
 * `git push -u <remote-name> <branch-name>` -- pushes a branch called `<branch-name>` for the first time to the remote called `<remote-name>`, and sets up remote tracking for that branch (with the -u flag). Typically this command will look something like `git push -u origin navbar`.
 
-
 ## Merging/fixing conflicts
+
+* `git merge <branch-name>` -- merge changes from `<branch-name>` into your current branch. If there are no conflicts, this will open an editor like "vi" and auto-populate a commit message for you, which you can just save as-is. (If it is "vi", hold "SHIFT" and press "Z" twice to save and quit.)
+
+* `git merge --no-ff <branch-name>` -- same as above, but will also maintain a nicer branch history. It's usually recommended to include the `--no-ff` flag when merging branches.
+
+* `git mergetool` -- open the default git tool for fixing conflicts. If after a merge there are a bunch of conflicts (shows up in the terminal with "CONFLICT"), you'll need to fix those conflicts before the merge will complete.
 
 ## The Workflow
 
