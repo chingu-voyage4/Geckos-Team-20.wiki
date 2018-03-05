@@ -67,8 +67,11 @@
   - Please check Git Workflow page in this wiki.
 
 * Git Commits
-  - Commit often. Use atomic approach when commiting: https://www.freshconsulting.com/atomic-commits/
-  - [7 Rules of Commit Messages](https://chris.beams.io/posts/git-commit/)
+  - **Commit often.** Use **atomic approach** when commiting: https://www.freshconsulting.com/atomic-commits/
+
+  - You are highly encouraged to use **`git commit`**. It is good for health.
+
+  - Apply these _[7 Rules of Commit Messages](https://chris.beams.io/posts/git-commit/)_
   1. Separate subject from body with a blank line
   2. Limit the subject line to 50 characters
   3. Capitalize the subject line
