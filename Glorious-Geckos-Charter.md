@@ -66,7 +66,9 @@
   - We will be merged with `master` only for deployment.
   - Please check Git Workflow page in this wiki.
 
-* [7 Rules of Commit Messages](https://chris.beams.io/posts/git-commit/)
+* Git Commits
+  - Commit often. Use atomic approach when commiting: https://www.freshconsulting.com/atomic-commits/
+  - [7 Rules of Commit Messages](https://chris.beams.io/posts/git-commit/)
   1. Separate subject from body with a blank line
   2. Limit the subject line to 50 characters
   3. Capitalize the subject line
