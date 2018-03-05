@@ -1,3 +1,33 @@
+# Branch Naming Convention
+
+* Branch names are consist of _three elements_: _Issue Type_ **`<type>`**, _Feature Name_ **`<name>`** and _Issue Number_ **`#`**.
+
+* Generally, feature name will depend on a user story. Therefore, it will be a long name. If feature name is too long, please use a _shorter_ yet _descriptive_ one. When feature name is more than one word, use _camelCase_.
+
+* For Waffle automatation:
+  - Add _pound sign_ _(hash sign)_ **`#`** just before the issue number.
+  - Do not use slash `/` between issue name and number.
+
+* Use _hyphens_ **`-`** to separate _elements_.
+
+* For example --
+  - **Issue Type:** Feature
+  - **Issue Name:** As a User I can sign-up, login and logout.
+  - **Issue No:** 12
+  - Branch name will can be **`feature-userAuth-#12`**.
+
+* When several people are working on the same feature, it might be convenient to have personal feature branches and a team-wide feature branch. Use the following naming convention:
+
+```
+git checkout -b feature-userAuth-#12-master # team wide branch
+git checkout -b feature-userAuth-#12-raj # Raj's personal branch
+git checkout -b feature-userAuth-#12-shalini # Shalini's personal branch
+```
+
+* With this naming convention, we can be _use Waffle automatically_.
+
+* _Be consistent_ with using this format.
+
 # Common Commands
 
 ## Creating/switching to/deleting branches
@@ -47,8 +77,68 @@
 
 * `git remote remove <remote-name>` -- remove a remote. You'll no longer be able to push/pull from that remote unless you add it back.
 
-## The Workflow
+# The Workflow
 
+For these commands, we'll assume a simple structure where the `development` branch is the one you branch off of to do development work. `master` branch is only for deployment in this practice, and only `development` branch can merge into `master` branch!
 
+In a real dev environment, your team will likely have many layers between the code you develop on and the  master branch, such as some deployment branches, QA branches, etc.
+
+## Start working on a new feature branch
+
+1. `git checkout development`
+
+2. `git pull` -- makes sure that you're starting from the latest code
+
+3. `git checkout -b <new-branch-name>` -- create and checkout a new branch
+
+## Merge a local branch to the local development branch.
+
+**_WARNING!!! Only to be used when working alone on a project_**
+
+Assuming you're already on your feature branch and have finished developing the new feature and would like to merge it into the main master branch code:
+
+1. (Add and commit your code from the feature branch)
+
+2. `git checkout development`
+
+3. `git pull` -- Just in case it was updated from somewhere else, like directly from GitHub.
+
+4. `git merge --no-ff <feature-branch>`
+
+## Prepare to open a pull request on Github
+
+1. `git checkout development` -- (or other starting-point branch)
+
+2. `git pull` -- make sure you have the latest code, in case the development branch has progressed since you branched off of it when you started working on this new branch
+
+3. `git checkout <feature-branch>` -- Move back to the branch you've been working on
+    1. If there was new code pulled down to the `development` branch after running `git pull`, you'll now run `git merge --no-ff development` to update your current branch with the changes that have recently been made on `development
+`.
+
+    2. If there were conflicts when merging in the previous step, you'll fix those now with git `mergetool`, finishing everything off with `git commit` (no `-m` this time) and saving the pre-populated merge commit message.
+
+4. **TEST YOUR PROJECT** - Don't push up a branch that includes code that broke your project! Before you push, run the project to make sure it seems to be working as expected. If you have automated tests written, run all of them now.
+
+5. `git push -u origin <feature-branch>` -- push your branch to GitHub
+
+6. Go to your GitHub repo and create a new pull request with the branch you just pushed.
+  - Let your team look at the changes you made, add comments, suggest new changes or fixes, etc. Make sure to remove any `console.logs` or commented-out code. Think of the `development` branch as a final draft of a college paper.
+
+## Clean up after successfully completing a pull request
+
+1. GitHub offers to delete the remote branch you just merged to `development`. This is usually a good idea to avoid extraneous, unused branches from cluttering up the repository.
+  - If you forgot to delete the remote branch from GitHub or chose not to, but now would like to delete it, you can delete a remote branch on GitHub from the terminal by running `git push --delete <remote-name> <branch-name>`. This would likely be something like `git push --delete origin navbar`.
+
+2. `git checkout development` -- move to the development branch, where you just finished merging your code via the pull request on GitHub.
+
+3. `git pull` -- pull down those latest changes
+
+4. `git branch -d <feature-branch>` -- since your branch has been successfully merged, you don't need the local copy of it anymore and it should be removed.
+
+5. `git fetch --prune` -- remove the local tracking branches that you deleted from the remote repo.
 
 ## Reference
+
+This article is copied from **_Git Commands and Workflows Cheat Sheet_** article written by **_Bob Ziroll_**. Some text has altered for this specific project. Thank you, Bob Ziroll, for this kind and great cheat-sheet!
+
+Here is the link of original post: https://coursework.vschool.io/git-commands-and-workflows-cheat-sheet/
