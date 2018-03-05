@@ -1,33 +1,90 @@
-# Learning Goals
+## 1. Purpose of Glorious Geckos
 
-* Frontend
-  - Using Bootstrap
-  - Add some cool interaction with using JavaScript and libraries
-  - Using AJAX
+* Glorious Geckos is one of the Tier-2 Geckos teams in Voyage-4 of Chingu Organization.
 
-* Backend
-  - Authentication
-  - Database Integration
-  - REST API
+* The purpose of Glorious Geckos is to learn and improve in web development through building a web application with working in a remote development team collaboratively and asynchronously.
 
-* Quality
-  - Unit Testing
-  - Using Style Guides
-  - Using Linter and Code Formatter
-  - Continuous Integration
+* Glorious Geckos imagines:
 
-* Collabration
-  - Using Git and Github
-  - Code Reviews
-  - Pair Programming
+  - Great web applications,
+  - Perfect code bases,
+  - A warm and welcoming community,
+  - Geckos who are **GLORIOUS!**
 
-* Deployment
+* Glorious Geckos are here only to learn and share experience.
 
-# Project Selection
+## 2. Learning Goals
 
-We are going to build a clone of Pinterest.
+* Glorious Geckos are aiming to learn and improve in:
 
-# Issue Tracking
+  - Front End
+    - Using Bootstrap
+    - Add some cool interaction with using JavaScript and libraries
+    - Using AJAX
+
+  - Backend
+    - Authentication
+    - Database Integration
+    - REST API
+
+  - Quality
+    - Unit Testing
+    - Using Style Guides, Linters and Code Formatters.
+    - If possible, Continuous Integration.
+
+  - Collabration
+    - Using Git and Github
+    - Doing Code Reviews
+    - Pair Programming
+
+  - Deployment
+    - Send to web application to the sky behind the Falcon's Heavy!
+
+![falcon-heavy-gif](https://media.giphy.com/media/3ohs4rclkSSrNGSlFK/giphy.gif)
+
+## 2. Project Selection
+
+### Goal
+
+* We are going to build a clone of Pinterest.
+
+### The Stack
+
+* We will be using these languages/technologies/frameworks:
+
+  - Front End: HTML, CSS, JavaScript and JS Libraries
+  - Back End: Node.js and Express
+  - Database: MongoDB
+
+## 3. Workflow
+
+### Version Control and Code Sharing
+* Git Workflow
+
+### Communication Frequency and Tools
+* Scrum Meetings and Chingu Weekly Check-ins
+  - Slack
+* Always-on Communication
+  - Discord
+* Video conferences, screen-sharing, pair programming: Google Hangouts
+
+### Issue Tracking
+* Issue Labeling
+* Issue Template
+* Waffle
+
+### Development Environment
+* Working on locals
+* Development Tools
+
+### Style Guide
+* Airbnb Style Guides
+* Recommended Linter and Code Formatter
+
+### Unit Testing
+
+
+### Issue Tracking
 
 * We are using Waffle for issue tracking.
 
@@ -41,3 +98,8 @@ We are going to build a clone of Pinterest.
     - Priority
   - State labels will be given automatically by Waffle. Please don't assign any state labels to issues.
   - Status labels will be only given for closed issues.
+
+## 4. Minimum Viable Product (MVP)
+
+* Pinterest Clone web application will contain these features.
+  - **_TBD_**
