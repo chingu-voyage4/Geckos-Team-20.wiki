@@ -38,9 +38,9 @@
     - Pair Programming
 
   - Deployment
-    - Send to web application to the sky behind the Falcon's Heavy!
+    - Send to web application to the sky behind the Falcon Heavy!
 
-![falcon-heavy-gif](https://media.giphy.com/media/3ohs4rclkSSrNGSlFK/giphy.gif)
+![falcon-heavy](https://media.giphy.com/media/iM2zk4rboByQE/giphy.gif)
 
 ## 2. Project Selection
 
@@ -60,44 +60,60 @@
 
 ### Version Control and Code Sharing
 * Git Workflow
+  - We will be using Git Feature Branch workflow.
+  - Our default branch will be `development`
+  - Feature branches will be checkout from `development` and pull requests will be open to merge with `development` again.
+  - We will be merged with `master` only for deployment.
+  - Please check Git Workflow page in this wiki.
+
+* [7 Rules of Commit Messages](https://chris.beams.io/posts/git-commit/)
+  1. Separate subject from body with a blank line
+  2. Limit the subject line to 50 characters
+  3. Capitalize the subject line
+  4. Do not end the subject line with a period
+  5. Use the imperative mood in the subject line
+  6. Wrap the body at 72 characters
+  7. Use the body to explain what and why vs. how
 
 ### Communication Frequency and Tools
 * Scrum Meetings and Chingu Weekly Check-ins
   - Slack
+  - You should make at least two stand-ups every week for Chingu. The Wizard will remind it.
+  - Everyday you code, please submit a stand-up.
+  - Chingu weekly check-ins will be send via Google Forms. Check your e-mail every Monday.
 * Always-on Communication
   - Discord
+  - You can leave open Discord while coding. Fast communication.
 * Video conferences, screen-sharing, pair programming: Google Hangouts
+  - Google Hangout
+  - When you need further help, pair programming or when we are have video meeting.
 
 ### Issue Tracking
 * Issue Labeling
-* Issue Template
+  - Give your code related issues these 3 labels: Type, Priority, Scope.
+  - State labels are been assigned by WaffleBot.
+  - Status labels will be only given for closed issues.
 * Waffle
+  - We will be using Waffle for issue tracking.
 
 ### Development Environment
 * Working on locals
+
 * Development Tools
+  - Please see this issue: https://github.com/chingu-voyage4/Geckos-Team-20/issues/7
 
 ### Style Guide
 * Airbnb Style Guides
+  - For maintainable and beautiful code base please use Airbnb Style Guide!
+  - https://github.com/airbnb/javascript#airbnb-javascript-style-guide-
+
 * Recommended Linter and Code Formatter
+  - Linter: ESLinter
+  - Code Formatter: Prettier
+  - Tutorial: https://www.39digits.com/configure-prettier-and-eslint-in-visual-studio-code/
 
 ### Unit Testing
-
-
-### Issue Tracking
-
-* We are using Waffle for issue tracking.
-
-* Issue Reporting Template
-  - _Work in progress_
-
-* Issue Labels
-  - When an issue is created it should label with these 3 categories:
-    - Type
-    - Scope
-    - Priority
-  - State labels will be given automatically by Waffle. Please don't assign any state labels to issues.
-  - Status labels will be only given for closed issues.
+* **_TBD_**
 
 ## 4. Minimum Viable Product (MVP)
 
