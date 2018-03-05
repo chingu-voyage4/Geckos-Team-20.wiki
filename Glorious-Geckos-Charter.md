@@ -67,8 +67,8 @@
   - Please check **[Git Workflow](https://github.com/chingu-voyage4/Geckos-Team-20/wiki/Git-Workflow)** page in this wiki.
 
 * **Git Commits**
-  - **Commit often.** Use **atomic approach** when commiting: https://www.freshconsulting.com/atomic-commits/
-
+  - **Commit early and often.** Use **atomic approach** when commiting: https://www.freshconsulting.com/atomic-commits/
+  - Each commit should be _a single logical change_. Don't make several logical changes in one commit. For example, if a patch fixes a bug and optimises the performance of a feature, split it into two separate commits.
   - You are highly encouraged to use **`git commit`**. It is good for health.
 
   - Apply these _[7 Rules of Commit Messages](https://chris.beams.io/posts/git-commit/)_
