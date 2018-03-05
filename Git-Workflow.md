@@ -35,6 +35,20 @@
 
 * `git mergetool` -- open the default git tool for fixing conflicts. If after a merge there are a bunch of conflicts (shows up in the terminal with "CONFLICT"), you'll need to fix those conflicts before the merge will complete.
 
+## Cloning, working with remotes
+
+* `git clone <ssh or https url>` download a project from a remote repository and put everything in a new folder with the same name as a the repository's name. Also sets up a remote called `origin` set to the same location as `<ssh or https url>` for future pushing/pulling from this remote.
+
+* `git clone <ssh or https url> <new-folder-name>` -- same as above, but choose a different name for the local folder if you don't want it to have the same name as the repository.
+
+* `git remote -v` -- check the URL of all your remotes.
+
+* `git remote add <remote name> <ssh or https url>` -- create a new "remote" address for pushing/pulling branches. The super common convention for your first/main remote is to use the name `origin`, so the command above will typically look like `git remote add origin <ssh or https url>`. You may, however, add as many remotes as you'd like, in case you want to push your code to more than one remote repository.
+
+* `git remote remove <remote-name>` -- remove a remote. You'll no longer be able to push/pull from that remote unless you add it back.
+
 ## The Workflow
+
+
 
 ## Reference
